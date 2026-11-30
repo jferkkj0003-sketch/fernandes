@@ -15,10 +15,10 @@
   --orange: #263b70; --orange-2: #172750; --orange-3: #526ba6;
   --cream: #f3eee4;
 
-  --bg: #f3eee4; --bg-2: #ece5d6;
-  --surface: #fbf8f2; --surface-solid: #fbf8f2; --surface-2: #f4efe4;
-  --field: #fffdf8;
-  --line: #e7dfcf; --line-2: #d9cfba;
+  --bg: #f3f6fa; --bg-2: #e8eef6;
+  --surface: #ffffff; --surface-solid: #ffffff; --surface-2: #edf2f8;
+  --field: #ffffff;
+  --line: #dce5f0; --line-2: #cbd8e7;
   --text: #1b2255; --text-2: #3a4170; --muted: #6d7090;
   --reading-text: var(--text-2); --reading-muted: var(--muted); --reading-heading: var(--text);
 
@@ -46,7 +46,7 @@
   --surface: #171e4a; --surface-solid: #171e4a; --surface-2: #1f2759;
   --field: #10153a;
   --line: #2a3370; --line-2: #3a4592;
-  --text: #f4efe6; --text-2: #d3d5ee; --muted: #a0a6d0;
+  --text: #f4f7fc; --text-2: #d3d5ee; --muted: #a0a6d0;
 
   --blue: #263b70; --blue-text: #b8c9f5; --blue-soft: rgba(65, 91, 150, .2);
   --green: #34c283; --green-text: #5fdba2; --green-soft: rgba(52, 194, 131, .17);
@@ -65,15 +65,15 @@
 /* painéis do app e da consulta usam tokens próprios (--p-*) em modelo.css */
 .fx-page, .fd-page,
 :root[data-theme="light"] .fx-page, :root[data-theme="light"] .fd-page {
-  --p-card: #fbf8f2; --p-card-2: #f3eee3; --p-bd: #e7dfcf; --p-sep: #ece5d6;
-  --p-text: #1b2255; --p-dim: #3a4170; --p-mute: #6d7090; --p-field: #fffdf8;
+  --p-card: #ffffff; --p-card-2: #edf2f8; --p-bd: #dce5f0; --p-sep: #e8eef6;
+  --p-text: #1b2255; --p-dim: #3a4170; --p-mute: #6d7090; --p-field: #ffffff;
   --p-accent: #263b70; --p-accent-2: #172750;
   --s-open: #1f9d62; --s-wait: #d4900a; --s-closed: #4b57c8; --s-req: #263b70; --s-pink: #d6407f;
   --p-shadow: 0 14px 30px -24px rgba(27, 34, 85, .5);
 }
 :root[data-theme="dark"] .fx-page, :root[data-theme="dark"] .fd-page {
   --p-card: #171e4a; --p-card-2: #1f2759; --p-bd: #2a3370; --p-sep: #232b62;
-  --p-text: #f4efe6; --p-dim: #d3d5ee; --p-mute: #a0a6d0; --p-field: #10153a;
+  --p-text: #f4f7fc; --p-dim: #d3d5ee; --p-mute: #a0a6d0; --p-field: #10153a;
   --s-open: #34c283; --s-wait: #f2b13a; --s-closed: #8c8cf0; --s-req: #526ba6; --s-pink: #ff7fb3;
   --p-shadow: 0 16px 34px -24px rgba(0, 0, 0, .75);
 }
@@ -389,3 +389,10 @@ tbody tr:hover td { background: rgba(65, 91, 150, .05); }
 /* Contraste dos destaques azuis sobre cartões e menu escuros. */
 .kpi.tone-orange .kpi-value, :root[data-theme="dark"] .kpi.tone-orange .kpi-value { color: #c7d7ff; }
 .nav-item.active { outline: 1px solid rgba(190, 208, 255, .55); }
+
+/* Superfícies claras e contraste nos indicadores. */
+:root:not([data-theme="dark"]) .kpi { background: #fff; border-color: #dce5f0; color: #172750; box-shadow: 0 10px 24px rgba(25, 48, 86, .09); }
+:root:not([data-theme="dark"]) .kpi-label, :root:not([data-theme="dark"]) .kpi-value { color: #172750; }
+:root:not([data-theme="dark"]) .kpi-value small, :root:not([data-theme="dark"]) .kpi-hint, :root:not([data-theme="dark"]) .kpi-foot { color: #5c6f8d; }
+:root:not([data-theme="dark"]) .kpi.tone-orange .kpi-value { color: #2455a0; }
+:root:not([data-theme="dark"]) .kpi .mirror-gloss { --gloss-top: rgba(230, 238, 250, .45); --gloss-spot: rgba(205, 222, 248, .38); --gloss-streak: rgba(210, 226, 250, .4); --gloss-edge: rgba(255,255,255,.8); }
