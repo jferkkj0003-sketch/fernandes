@@ -5,7 +5,11 @@ import SharedDashboard from './SharedDashboard.jsx';
 import InviteSignup from './InviteSignup.jsx';
 import './theme.css';
 import './modelo.css';
-import './sispro.css'; // visual SISPRÓ: menu azul-marinho, laranja, creme e efeito espelho (sempre por último)
+import './solid-dashboard.css';
+import './glass.css';
+import './consultation-glass.css';
+import './app-glass.css';
+import './hover-kpi.css';
 
 const sharedToken = new URLSearchParams(window.location.search).get('painel');
 const inviteToken = new URLSearchParams(window.location.search).get('convite');
