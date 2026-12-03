@@ -18,3 +18,9 @@
 @media (max-width: 800px) { .app-frame .sidebar, :root[data-theme="light"] .app-frame .sidebar { background: #17345e; } }
 .app-frame .sidebar .nav-item svg, .app-frame .sidebar .nav-item.active svg { color: #e3edfc; }
 .app-frame .sidebar .profile-text, .app-frame .sidebar .profile-text span { color: #e3edfc; }
+.closure-heading { align-items: flex-start; }
+.closure-email-compact { margin-left: auto; }
+.closure-email-toggle { display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 0; border-radius: 6px; background: transparent; color: var(--g-text-2, var(--text-2)); font-size: 12px; cursor: pointer; }
+.closure-email-toggle:hover, .closure-email-toggle:focus-visible { background: var(--g-fill-flat, var(--surface-2)); }
+.closure-email-compact form { width: min(560px, 100%); margin-top: 10px; padding: 14px; border: 1px solid var(--g-border, var(--line)); border-radius: 12px; background: var(--g-fill, var(--surface)); }
+@media (max-width: 700px) { .closure-email-compact { margin-left: 0; width: 100%; } }

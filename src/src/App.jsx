@@ -1640,9 +1640,8 @@ function Closures({ user, tickets, closures, canDelete, onGenerate, onPreview, o
     .sort((a, b) => Number(b.number) - Number(a.number));
 
   return <><PageHeading eyebrow="CONSOLIDAÇÃO" title="Fechamentos" subtitle="Feche os tickets pendentes por motorista." />
-    <ClosureEmailPreferences user={user} />
     <section className="panel closure-filters">
-      <div className="panel-heading"><div><h2>Novo fechamento</h2><p>Gere o fechamento na linha do motorista. Entram todos os tickets em aberto dele.</p></div></div>
+      <div className="panel-heading closure-heading"><div><h2>Novo fechamento</h2><p>Gere o fechamento na linha do motorista. Entram todos os tickets em aberto dele.</p></div><ClosureEmailPreferences user={user} /></div>
       <ClosingOverview tickets={pendingTickets} onGenerate={onGenerate} />
     </section>
     <section className="panel list-panel"><div className="panel-heading"><div><h2>Aguardando envio por e-mail <span className="subtle-count">{pendingClosures.length}</span></h2><p>Fechamentos já gerados que ainda precisam ser enviados.</p></div></div>

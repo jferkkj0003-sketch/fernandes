@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Mail, Settings2, Check } from 'lucide-react';
+import { Settings2, Check } from 'lucide-react';
 import { cloudConfigured, saveClosureEmailRecipients } from './lib/cloud';
 import { normalizeRecipients } from './lib/email-recipients';
 
@@ -29,13 +29,13 @@ export default function ClosureEmailPreferences({ user }) {
     } catch (saveError) { setError(saveError.message || 'Não foi possível salvar os destinatários. Tente novamente.'); }
     finally { setBusy(false); }
   };
-  return <section className="panel closure-email-preferences" aria-labelledby="closure-email-title">
-    <div className="panel-heading"><div><h2 id="closure-email-title"><Mail size={18} /> Destinatários do fechamento</h2>{open && <p>Defina os e-mails principais e quem recebe cópia. Esta preferência fica vinculada à sua conta.</p>}</div><button type="button" className="button secondary" disabled={busy} aria-expanded={open} aria-controls="closure-email-form" onClick={() => { setOpen(!open); setError(''); setMessage(''); }}><Settings2 size={16} /> {open ? 'Recolher' : 'Expandir'}</button></div>
+  return <div className="closure-email-compact">
+    <button type="button" className="closure-email-toggle" disabled={busy} aria-expanded={open} aria-controls="closure-email-form" onClick={() => { setOpen(!open); setError(''); setMessage(''); }}><Settings2 size={14} /> {open ? 'Recolher destinatários' : 'Destinatários'}</button>
     {open && <form id="closure-email-form" onSubmit={save}>
       <div className="filter-fields closure-email-fields"><label>Para — destinatários principais<textarea value={to} onChange={(event) => setTo(event.target.value)} disabled={busy} placeholder="financeiro@empresa.com.br; pagamentos@empresa.com.br" autoComplete="off" spellCheck={false} /></label><label>CC — receber uma cópia<textarea value={cc} onChange={(event) => setCc(event.target.value)} disabled={busy} placeholder="logistica@empresa.com.br" autoComplete="off" spellCheck={false} /></label></div>
       <p className="closure-email-help">Separe os endereços com ponto e vírgula, vírgula ou uma linha por e-mail. Para remover um destinatário, apague o endereço e salve.</p>
       {error && <p className="admin-delete-error" role="alert">{error}</p>}{message && <p className="account-message" role="status">{message}</p>}
       <div className="form-actions"><button type="button" className="button secondary" disabled={busy} onClick={() => { setTo(saved.to); setCc(saved.cc); setOpen(false); setError(''); setMessage(''); }}>Cancelar</button><button className="button primary" disabled={busy}><Check size={16} /> {busy ? 'Salvando…' : 'Salvar destinatários'}</button></div>
     </form>}
-  </section>;
+  </div>;
 }
