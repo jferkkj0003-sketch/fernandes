@@ -1,0 +1,25 @@
+/* Consulta: cores sólidas e cartões destacados. */
+:root:has(.fx-page), :root:has(.shared-stage) { background: #0d172b; }
+:root:has(.fx-page) body::before, :root:has(.shared-stage) body::before { background: #0d172b; }
+:root[data-theme="light"]:has(.fx-page), :root[data-theme="light"]:has(.shared-stage) { background: #edf2f8; }
+:root[data-theme="light"]:has(.fx-page) body::before, :root[data-theme="light"]:has(.shared-stage) body::before { background: #edf2f8; }
+.fx-page, .shared-stage { --g-fill: #18263e; --g-fill-strong: #243653; --g-fill-flat: #243653; --g-field: #111e33; --g-border: #3b4f6e; --g-border-soft: #344863; --g-shadow: 0 8px 20px rgba(0,0,0,.2); --g-hi: none; --p-card-2: #243653; }
+:root[data-theme="light"] .fx-page, :root[data-theme="light"] .shared-stage { --g-fill: #fff; --g-fill-strong: #f3f7fd; --g-fill-flat: #f1f5fa; --g-field: #fff; --g-border: #cbd8e8; --g-border-soft: #dbe4ee; --g-shadow: 0 5px 16px rgba(24,49,87,.1); --g-hi: none; --p-card-2: #e8eef7; }
+.fx-page :is(.fx-card, .fd-card, .fx-kpi, .fx-banner, .fx-alert, .fx-date, .fx-icon-btn, .fx-chips, .fx-field select, .fx-date-filter-toggle) { backdrop-filter: none; -webkit-backdrop-filter: none; }
+.fx-page .fx-kpi { background: var(--g-fill); border: 1px solid var(--g-border); border-top: 4px solid var(--c); box-shadow: var(--g-shadow); }
+.fx-page .fx-kpi::before { display: none !important; }
+.fx-page .fx-kpi-ico { background: var(--c); box-shadow: none; }
+.fx-page .fx-kpi.total { background: #234b85; border-color: #234b85; border-top-color: #6ca7f8; box-shadow: var(--g-shadow); }
+.fx-page .fx-kpi.total .fx-kpi-ico { background: #4775b4; box-shadow: none; }
+.fx-page :is(.fx-logo, .fx-banner-icon) { background: #285da4; box-shadow: none; }
+.fx-page .fx-chips button.on { background: #285da4; color: #fff; box-shadow: none; }
+.fx-page .fx-avatar { background: var(--c); box-shadow: none; }
+.fx-page .fx-weight-ring > div { background: #18263e; }
+:root[data-theme="light"] .fx-page .fx-weight-ring > div { background: #fff; }
+.fx-page .fd-glass-chart .fd-hbar .track i { background: var(--bar-color, #3977c7) !important; box-shadow: none; }
+.fx-page .fx-breakdown { overflow: visible; }
+.fx-page .fx-breakdown:hover, .fx-page .fx-breakdown:focus-within { z-index: 20; }
+.fx-page .fx-breakdown-pop { background: #172740; border-color: #627a9a; color: #fff; }
+.fx-page .fx-breakdown-pop b { color: #fff; }
+.fx-page dialog.fx-ticket-dialog { background: #18263e; }
+:root[data-theme="light"] .fx-page dialog.fx-ticket-dialog { background: #fff; }

@@ -10,6 +10,7 @@ import './glass.css';
 import './consultation-glass.css';
 import './app-glass.css';
 import './hover-kpi.css';
+import './consultation-solid.css';
 
 const sharedToken = new URLSearchParams(window.location.search).get('painel');
 const inviteToken = new URLSearchParams(window.location.search).get('convite');
