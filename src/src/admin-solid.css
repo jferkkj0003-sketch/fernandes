@@ -1,0 +1,20 @@
+/* Paleta sólida para o aplicativo administrativo. */
+:root:has(.app-frame) { --g-btn: #2253a0; --g-btn-shadow: 0 4px 12px rgba(20,49,97,.24); --g-fill: #1a2a43; --g-fill-strong: #243957; --g-fill-flat: #243957; --g-field: #142138; --g-border: #405776; --g-border-soft: #354a66; --g-hi: none; --g-shadow: 0 5px 16px rgba(5,15,30,.22); }
+:root[data-theme="light"]:has(.app-frame) { --g-fill: #fff; --g-fill-strong: #f4f8fd; --g-fill-flat: #edf3fa; --g-field: #fff; --g-border: #c9d7e8; --g-border-soft: #dbe5f1; --g-hi: none; --g-shadow: 0 4px 14px rgba(26,54,92,.1); }
+:root:has(.app-frame) body::before { background: #101d31; }
+:root[data-theme="light"]:has(.app-frame) body::before { background: #e8f0f9; }
+.app-frame .sidebar, :root[data-theme="light"] .app-frame .sidebar { background: #17345e; border-color: #34547c; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.app-frame .sidebar .nav-item, .app-frame .sidebar .workspace-label, .app-frame .sidebar .profile-row, .app-frame .sidebar .brand-lockup { color: #e3edfc; }
+.app-frame .sidebar .nav-item:hover { background: #284d7b; color: #fff; }
+.app-frame .sidebar .nav-item.active { background: #2863b0; color: #fff; box-shadow: none; }
+.app-frame .sidebar .nav-count { background: #e7f0ff; color: #17345e; }
+.app-frame .topbar, :root[data-theme="light"] .app-frame .topbar, :root[data-theme="dark"] .app-frame .topbar { background: #1a2a43; border-color: #405776; backdrop-filter: none; -webkit-backdrop-filter: none; }
+:root[data-theme="light"] .app-frame .topbar { background: #fff; border-color: #c9d7e8; }
+.app-frame :is(.panel, .fd-card, .fd-alert, .metric-card, .login-card, .invite-card) { backdrop-filter: none; -webkit-backdrop-filter: none; }
+.app-frame .button.primary, .app-frame .fd-page .button.primary { background: #2253a0; color: #fff; border-color: #2253a0; box-shadow: none; }
+.app-frame .kpi { background: #1a2a43; border: 1px solid #405776; box-shadow: 0 5px 16px rgba(5,15,30,.22); }
+:root[data-theme="light"] .app-frame .kpi { background: #fff; border-color: #c9d7e8; box-shadow: 0 4px 14px rgba(26,54,92,.1); }
+.app-frame .fd-chips button.on { background: #2253a0; color: #fff; }
+@media (max-width: 800px) { .app-frame .sidebar, :root[data-theme="light"] .app-frame .sidebar { background: #17345e; } }
+.app-frame .sidebar .nav-item svg, .app-frame .sidebar .nav-item.active svg { color: #e3edfc; }
+.app-frame .sidebar .profile-text, .app-frame .sidebar .profile-text span { color: #e3edfc; }
